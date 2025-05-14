@@ -1,1 +1,0 @@
-* Darshan-runtime installation and usage
